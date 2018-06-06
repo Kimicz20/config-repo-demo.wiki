@@ -1,1 +1,2 @@
 Welcome to the config-repo-demo wiki!
+一天学习
