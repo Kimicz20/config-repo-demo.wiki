@@ -5,6 +5,7 @@
 2.Spring Boot热部署
 
 3.Spring Boot与SpringMVC之间对应关系
+  
   1).Spring Boot中DispatcherServletAutoConfiguration会自动配置DispatcherServlet
   2).ViewResolver两种方式配置
      a.通过application.pproperties 
